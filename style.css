@@ -1,0 +1,57 @@
+/* Reset margin mặc định */
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    margin: 40px;
+}
+
+/* Card chính */
+.card {
+    background: #fff;
+    width: 400px;
+    margin: auto;
+    border-radius: 15px;
+    overflow: hidden; /* bo góc cả hình */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Hover: phóng to nhẹ + bóng đậm hơn */
+.card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Ảnh trong card */
+.card img {
+    width: 100%;
+    display: block;
+}
+
+/* Nội dung card */
+.card-content {
+    padding: 20px;
+}
+
+/* Tiêu đề */
+.card-content h2 {
+    margin-top: 0;
+    color: darkslateblue;
+}
+
+/* Nút */
+.card-content button {
+    background: #4CAF50;
+    border: none;
+    padding: 10px 18px;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+
+/* Hover nút */
+.card-content button:hover {
+    background: #45a049;
+}
